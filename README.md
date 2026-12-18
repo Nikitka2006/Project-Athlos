@@ -22,35 +22,42 @@ Dockerfile, docker-compose.yml, .env.example, .github/    развёртыван
 ```
 
 Каждая работа помечена Git-тегом: `pr1` … `pr13`.
+Быстрый запуск
 
-## Запуск через Docker с нуля
-
-На новой машине нужны Git и Docker Desktop (в Linux — Docker Engine и Compose). Node.js для сборки и запуска сайта не нужен: Docker собирает клиент и сервер в образе. Для необязательной smoke-проверки нужен Node.js 22 или новее.
-
-1. Склонируйте репозиторий и перейдите в его папку:
-
-   ```bash
-   git clone <URL-репозитория>
-   cd athlos
-   ```
-
-   Для ZIP-архива распакуйте проект и откройте терминал в папке с `docker-compose.yml`.
-2. Запустите Docker Desktop и дождитесь готовности Docker Engine.
-3. (Необязательно) Скопируйте `.env.example` в `.env` и задайте собственные `ATHLOS_SECRET` и `POSTGRES_PASSWORD`. Не помещайте реальные секреты в образ или репозиторий. Без `.env` проект использует демонстрационные значения.
-4. Соберите и запустите приложение вместе с PostgreSQL:
+```bash
+```
+# 1. сервер и сайт (данные в файле, больше ничего ставить не нужно)
+cd client \&\& npm install \&\& npm run build \&\& cd ..
+cd server \&\& npm start
+```
+```
+Для разработки клиента отдельно: `cd client \&\& npm run dev` (порт 5173) при запущенном сервере.
+```bash
+```
+2. то же, но с базой PostgreSQL
+docker compose up -d db
+cd server \&\& npm install
+DB=postgres DATABASE\_URL=postgres://athlos:athlos@localhost:5432/athlos npm start
+```
+```
+ 3. магазин на WordPress
+node cms/setup.mjs      # http://localhost:8080
+```
+```
+4. Соберка и запуск приложение вместе с PostgreSQL:
 
    ```bash
    docker compose up --pull always --build -d
    ```
 
-5. Проверьте состояние контейнеров и доступность сайта:
+5. Проверка состояние контейнеров и доступности сайта:
 
    ```bash
    docker compose ps
    ```
 
-   Дождитесь, пока `db` станет `healthy`, а приложение — `healthy`. Откройте http://localhost:3000; API проверки доступно по http://localhost:3000/api/health. Для локального подключения к PostgreSQL используется порт `5433`.
-6. При установленном Node.js 22+ проверьте основные сценарии:
+   Дождаться, пока `db` станет `healthy`, а приложение — `healthy`. Откройте http://localhost:3000; API проверки доступно по http://localhost:3000/api/health. Для локального подключения к PostgreSQL используется порт `5433`.
+6. Ппроверка основных сценарии:
 
    ```bash
    node tools/smoke.mjs
@@ -64,7 +71,6 @@ Dockerfile, docker-compose.yml, .env.example, .github/    развёртыван
 
 ## Запуск без Docker
 
-Нужен Node.js 22.13 или новее. Данные хранятся в файле, больше ничего ставить не нужно.
 
 ```bash
 cd client && npm install && npm run build && cd ..
@@ -73,7 +79,7 @@ cd server && npm start
 ```
 
 Для разработки клиента отдельно: `cd client && npm run dev` (порт 5173) при запущенном сервере.
-Сервер с PostgreSQL вместо файла: `docker compose up -d db`, затем в папке `server` команда `npm install` и запуск с переменными `DB=postgres` и `DATABASE_URL` (подробности в `docs/database.md`).
+Сервер с PostgreSQL вместо файла: `docker compose up -d db`, затем  запуск с переменными `DB=postgres` и `DATABASE_URL` (подробности в `docs/database.md`).
 Магазин на WordPress: `node cms/setup.mjs` (`cms/README.md`).
 
 Статические версии из первых работ открываются без сервера: `html-static/index.html`, `site/index.html`, `framework/public/index.html`.
@@ -106,4 +112,3 @@ npm run load            # нагрузка: 1000 пользователей од
 | `docs/requirements.md`, `docs/testing.md` | требования, набор тестов, матрица трассировки, дефекты (работа 11) |
 | `docs/optimization.md` | замеры «до и после», SEO, удобство использования, нагрузка (работа 12) |
 | `docs/deploy.md` | развёртывание с нуля, HTTPS, геопривязка, индексация, мониторинг (работа 13) |
-| `docs/Otchet_ATHLOS_sportpit.docx` | отчёт: требования, пользовательские истории, сценарии, модель данных, архитектура |

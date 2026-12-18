@@ -1,0 +1,42 @@
+# Всё приложение одной командой:  docker compose up --build
+# Сайт: http://localhost:3000   (база и сервер запускаются в нужном порядке, таблицы и данные создаются при первом запуске)
+# Только база для разработки:     docker compose up -d db
+#
+# Значения берутся из файла .env (см. .env.example); без него используются значения по умолчанию.
+# При первом запуске контейнер базы сам выполнит файлы из папки db/ по порядку:
+#   00 — создаст базу athlos_test для автотестов, 01 — таблицы, 02 — начальные данные.
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: athlos
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-athlos}
+      POSTGRES_DB: athlos
+    ports:
+      - "127.0.0.1:5433:5432"   # только для вас: из сети базу не видно
+    volumes:
+      - athlos-db:/var/lib/postgresql/data
+      - ./db:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U athlos -d athlos"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+    restart: unless-stopped
+
+  app:
+    build: .
+    depends_on:
+      db:
+        condition: service_healthy   # сервер стартует, когда база готова принимать запросы
+    ports:
+      - "3000:3000"
+    environment:
+      DB: postgres
+      DATABASE_URL: postgres://athlos:${POSTGRES_PASSWORD:-athlos}@db:5432/athlos
+      ATHLOS_SECRET: ${ATHLOS_SECRET:-dev-secret-change-me}
+      SITE_URL: ${SITE_URL:-}
+    restart: unless-stopped
+
+volumes:
+  athlos-db:

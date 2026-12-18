@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Пункты выдачи и залы — Athlos</title>
+</head>
+<body>
+  <header>
+    <p><a href="index.html"><strong>ATHLOS</strong></a> — спортивное питание с греческим характером</p>
+    <nav aria-label="Основное меню">
+      <ul>
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="catalog.html">Каталог</a></li>
+        <li><a href="points.html" aria-current="page">Пункты выдачи и залы</a></li>
+        <li><a href="info.html">Доставка и оплата</a></li>
+        <li><a href="cart.html">Корзина</a></li>
+        <li><a href="login.html">Вход</a></li>
+        <li><a href="register.html">Регистрация</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <nav aria-label="Хлебные крошки"><ol><li><a href="index.html">Главная</a></li><li aria-current="page">Пункты выдачи и залы</li></ol></nav>
+    <h1>Пункты выдачи и залы</h1>
+    <p>Заберите заказ в удобном пункте выдачи или в зале-партнёре. Получение бесплатное. Адреса демонстрационные.</p>
+
+    <form action="points.html" method="get">
+      <h2>Фильтр</h2>
+      <p><label for="city">Город</label><br>
+      <select id="city" name="city">
+        <option value="">Все города</option>
+        <option value="Москва">Москва</option>
+        <option value="Санкт-Петербург">Санкт-Петербург</option>
+        <option value="Казань">Казань</option>
+        <option value="Екатеринбург">Екатеринбург</option>
+      </select></p>
+      <fieldset>
+        <legend>Тип</legend>
+        <p><label><input type="radio" name="ptype" value="" checked> Все</label>
+        <label><input type="radio" name="ptype" value="pickup"> Пункты выдачи</label>
+        <label><input type="radio" name="ptype" value="gym"> Спортзалы</label></p>
+      </fieldset>
+      <p><label for="pq">Поиск по адресу или названию</label><br>
+      <input id="pq" name="pq" type="search"></p>
+      <p><button type="submit">Показать</button></p>
+    </form>
+
+    <table>
+      <caption>Пункты выдачи и залы-партнёры (10)</caption>
+      <thead><tr><th scope="col">Город</th><th scope="col">Тип</th><th scope="col">Название</th><th scope="col">Адрес</th><th scope="col">Часы работы</th></tr></thead>
+      <tbody>
+        <tr><td>Москва</td><td>Пункт выдачи</td><th scope="row">Пункт выдачи «Тверская»</th><td>ул. Тверская, 12</td><td>Ежедневно 9:00–21:00</td></tr>
+        <tr><td>Москва</td><td>Пункт выдачи</td><th scope="row">Пункт выдачи «Парк Победы»</th><td>Кутузовский пр-т, 24</td><td>Ежедневно 10:00–22:00</td></tr>
+        <tr><td>Москва</td><td>Спортзал</td><th scope="row">Зал «Олимп»</th><td>ул. Арбат, 35</td><td>Ежедневно 7:00–23:00</td></tr>
+        <tr><td>Москва</td><td>Спортзал</td><th scope="row">Фитнес-клуб «Спарта»</th><td>Ленинградский пр-т, 47</td><td>Круглосуточно</td></tr>
+        <tr><td>Санкт-Петербург</td><td>Пункт выдачи</td><th scope="row">Пункт выдачи «Невский»</th><td>Невский пр-т, 60</td><td>Ежедневно 9:00–21:00</td></tr>
+        <tr><td>Санкт-Петербург</td><td>Спортзал</td><th scope="row">Зал «Титан»</th><td>ул. Рубинштейна, 8</td><td>Ежедневно 7:00–23:00</td></tr>
+        <tr><td>Казань</td><td>Пункт выдачи</td><th scope="row">Пункт выдачи «Баумана»</th><td>ул. Баумана, 19</td><td>Ежедневно 10:00–20:00</td></tr>
+        <tr><td>Казань</td><td>Спортзал</td><th scope="row">Зал «Атлет»</th><td>ул. Петербургская, 52</td><td>Пн–Сб 8:00–22:00</td></tr>
+        <tr><td>Екатеринбург</td><td>Пункт выдачи</td><th scope="row">Пункт выдачи «Плотинка»</th><td>ул. Вайнера, 10</td><td>Ежедневно 9:00–21:00</td></tr>
+        <tr><td>Екатеринбург</td><td>Спортзал</td><th scope="row">Фитнес-клуб «Гефест»</th><td>ул. Малышева, 31</td><td>Круглосуточно</td></tr>
+      </tbody>
+    </table>
+  </main>
+  <footer>
+    <h2>Контакты</h2>
+    <p><a href="tel:+78000000000">+7 (800) 000-00-00</a><br>
+    <a href="mailto:hello@athlos.shop">hello@athlos.shop</a><br>
+    Ежедневно, 9:00–21:00</p>
+    <p>© 2026 Athlos. Учебный проект интернет-магазина спортивного питания.</p>
+  </footer>
+</body>
+</html>

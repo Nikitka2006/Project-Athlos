@@ -1,0 +1,21 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/style.css"><title>Корзина — Athlos</title></head>
+<body data-page="cart"><main class="wrap">
+<p class="crumbs"><a href="index.html">Главная</a> / Корзина</p><h1>Корзина</h1>
+<div id="empty" class="panel" hidden><h2>В корзине пока пусто</h2><p>Добавьте товары из каталога, и они появятся здесь.</p><a class="btn" href="catalog.html">Перейти в каталог</a></div>
+<div id="done" class="panel" hidden><h2>Спасибо, заказ оформлен</h2><p>Номер заказа <b id="order-num"></b> на сумму <b id="order-total"></b>. Мы свяжемся с вами для подтверждения.</p><p id="done-where"></p><a class="btn" href="catalog.html">Продолжить покупки</a></div>
+<div class="cart-grid" id="cart-wrap"><div><div id="items"></div>
+<p class="hint" id="guest">Есть аккаунт? <a href="login.html?next=cart.html">Войдите</a> или <a href="register.html?next=cart.html">зарегистрируйтесь</a>, чтобы заказы сохранялись в личном кабинете.</p>
+<form id="order" class="panel"><h2>Данные получателя</h2>
+<label class="field">Имя и фамилия<input name="fullname" required autocomplete="name" placeholder="Иван Петров"></label>
+<label class="field">Телефон<input name="phone" type="tel" required pattern="[0-9+\(\)\s\-]{10,}" autocomplete="tel" placeholder="+7 900 000-00-00"></label>
+<label class="field">Электронная почта<input name="email" type="email" autocomplete="email" placeholder="name@mail.ru"></label>
+<label class="field">Способ получения<select name="delivery"><option value="courier">Курьер (бесплатно от 3 000 ₽)</option><option value="point">Пункт выдачи или зал (бесплатно)</option></select></label>
+<div class="point-box" id="point-box" hidden><b id="point-name"></b><small id="point-addr"></small><a class="btn ghost sm" id="point-link" href="points.html?next=cart.html">Выбрать пункт выдачи или зал</a></div>
+<label class="field" id="addr">Адрес доставки<input name="address" required autocomplete="street-address" placeholder="Город, улица, дом, квартира"></label>
+<label class="field">Оплата<select name="pay"><option>Картой онлайн</option><option>При получении</option></select></label></form></div>
+<aside class="panel summary"><h2>Ваш заказ</h2>
+<div class="row"><span>Товары</span><b id="sub"></b></div><div class="row"><span>Доставка</span><b id="ship"></b></div><div class="row"><span>Скидка</span><b id="disc"></b></div>
+<div class="promo"><input id="promo" placeholder="Промокод" aria-label="Промокод"><button type="button" class="btn ghost sm" id="apply">Применить</button></div><small id="promo-msg" role="status">Попробуйте ATHLOS10</small>
+<div class="row total"><span>К оплате</span><b id="total"></b></div>
+<button class="btn" type="submit" form="order">Оформить заказ</button></aside></div>
+</main><script src="js/data.js"></script><script src="js/validate.js"></script><script src="js/main.js"></script></body></html>

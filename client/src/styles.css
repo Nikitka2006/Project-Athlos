@@ -1,0 +1,265 @@
+/* Athlos — стили. Цвета и размеры меняются в переменных ниже. */
+:root{--black:#0d0d0f;--red:#d90f1f;--red-d:#9b1b24;--red-l:#ff5c68;--bg:#f4f2f0;--sand:#eae6e3;--line:#ddd8d4;--ink:#16161a;--gray:#64646b}
+*{box-sizing:border-box;margin:0;padding:0}
+[hidden]{display:none!important}
+body{font:16px/1.5 Montserrat,system-ui,sans-serif;color:var(--ink);background:var(--bg);display:flex;flex-direction:column;min-height:100vh}
+main{flex:1;width:100%}
+a{color:inherit;text-decoration:none}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.wrap{max-width:1296px;margin:0 auto;padding:0 24px}
+h1{font-size:40px;font-weight:800;line-height:1.15}
+h2{font-size:32px;font-weight:700;line-height:1.2}
+small{color:var(--gray);font-size:13px}
+.crumbs{font-size:13px;font-weight:500;color:var(--gray);padding:24px 0 12px}
+.crumbs a:hover{color:var(--red)}
+.empty{grid-column:1/-1;padding:32px 0;color:var(--gray)}.empty a{color:var(--red);text-decoration:underline}
+
+/* шапка */
+.site{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+.bar{display:flex;align-items:center;gap:28px;min-height:76px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:24px;letter-spacing:.12em}
+.logo i{width:36px;height:36px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;font:800 18px Montserrat,sans-serif;letter-spacing:0}
+.bar nav{display:flex;gap:24px;font-size:15px;font-weight:500;margin-right:auto}
+.bar nav a:hover,.bar nav a.on{color:var(--red)}
+.search input{background:var(--bg);border:0;border-radius:20px;padding:10px 18px;width:190px;font-size:14px}
+.cart-link{background:var(--black);color:#fff;border-radius:20px;padding:10px 16px;font-size:14px;font-weight:600;white-space:nowrap}
+.cart-link:hover{background:var(--red)}
+
+/* кнопки */
+.btn{display:inline-block;border:0;border-radius:12px;background:var(--red);color:#fff;font:700 16px Montserrat,sans-serif;padding:15px 28px;cursor:pointer;text-align:center}
+.btn:hover{background:var(--red-d)}
+.btn.sm{padding:10px 16px;font-size:13px}
+.btn.ghost{background:none;border:2px solid currentColor;color:var(--black)}
+.btn.ghost:hover{background:var(--black);border-color:var(--black);color:#fff}
+
+/* банка-товар, нарисована на CSS */
+.tub{--h:170px;position:relative;width:calc(var(--h)*.72);height:var(--h);flex:none}
+.tub::before{content:'';position:absolute;top:0;left:7%;width:86%;height:20%;background:var(--red);border-radius:8px}
+.tub::after{content:'';position:absolute;bottom:0;left:0;width:100%;height:82%;background:var(--black);border-radius:14px}
+.tub span{position:absolute;z-index:1;top:46%;left:0;width:100%;height:26%;background:var(--red);color:#fff;display:grid;place-items:center;font-weight:800;font-size:calc(var(--h)*.085);letter-spacing:.08em}
+
+/* главная */
+.hero{background:var(--black);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding-top:72px;padding-bottom:72px}
+.hero h1{font-size:56px;line-height:1.18;margin-bottom:20px}
+.hero p{color:#cfcac6;font-size:18px;max-width:32em;margin-bottom:32px}
+.hero .actions{display:flex;gap:16px;flex-wrap:wrap}
+.hero .btn.ghost{color:#fff}.hero .btn.ghost:hover{background:#fff;border-color:#fff;color:var(--black)}
+.hero-art{position:relative;height:420px}
+.hero-art::before{content:'';position:absolute;top:0;left:50%;height:100%;aspect-ratio:1;transform:translateX(-50%);border-radius:50%;background:var(--red-d)}
+.hero-art .tub{position:absolute}
+.sec{padding:56px 0}.sec.alt{background:var(--sand)}
+.sec-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:28px}
+.more{font-weight:600;color:var(--red-d)}.more:hover{text-decoration:underline}
+.cats{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px}
+.cat{background:var(--sand);border-radius:16px;padding:28px 24px;display:grid;gap:4px;transition:background .2s,color .2s}
+.cat b{font-size:20px}.cat:hover{background:var(--black);color:#fff}.cat:hover small{color:#cfcac6}
+.perks{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:32px}.perks b{display:block;font-size:18px}
+
+/* карточки */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:20px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.card-img{background:var(--sand);display:grid;place-items:center;height:240px;position:relative}
+.badge{position:absolute;top:14px;left:14px;background:var(--red);color:#fff;font:700 11px Montserrat,sans-serif;padding:5px 10px;border-radius:8px}
+.card-body{padding:18px;display:grid;gap:8px;flex:1;align-content:start}
+.card-body h3{font-size:16px;font-weight:600}.card-body h3 a:hover{color:var(--red)}
+.rate{font-size:13px;color:var(--gray);font-weight:500}
+.buy{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:auto;padding-top:6px}
+.buy b{font-size:20px;font-weight:700}
+
+/* каталог */
+.toolbar{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-bottom:24px}
+.shop{display:grid;grid-template-columns:260px 1fr;gap:40px;padding-bottom:56px;align-items:start}
+.filters{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px 20px;display:grid;gap:24px}
+.filters h2{font-size:14px;margin-bottom:10px}
+.filters label{display:flex;gap:10px;align-items:center;font-size:14px;font-weight:500;padding:3px 0;cursor:pointer}
+.filters input[type=radio],.filters input[type=checkbox]{accent-color:var(--red);width:18px;height:18px}
+.range{display:flex;gap:8px}.range input{width:100%;min-width:0;background:var(--bg);border:0;border-radius:10px;padding:10px 12px;font-size:13px}
+
+/* формы */
+.field{display:grid;gap:6px;font-size:13px;font-weight:600;color:var(--gray)}
+.field input,.field select{background:var(--bg);border:1px solid transparent;border-radius:10px;padding:13px 16px;font-size:14px;font-weight:400;color:var(--ink)}
+.field [aria-invalid=true],textarea[aria-invalid=true]{border-color:var(--red)}
+.toolbar .field select{background:#fff;border-color:var(--line)}
+
+/* товар */
+.product{display:grid;grid-template-columns:1fr 1fr;gap:56px;padding:12px 0 40px}
+.gallery{background:var(--sand);border-radius:20px;display:grid;place-items:center;min-height:560px}
+.info{display:grid;gap:20px;align-content:start}
+.info h1{font-size:36px}
+.price{display:flex;gap:14px;align-items:center}.price b{font-size:40px;font-weight:700}.price s{color:var(--gray);font-size:20px}.price .badge{position:static}
+.opt h2{font-size:14px;margin-bottom:10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1px solid var(--line);background:#fff;border-radius:10px;padding:8px 14px;font-size:13px;font-weight:600;cursor:pointer}
+.chip:hover{border-color:var(--black)}.chip.on{background:var(--black);border-color:var(--black);color:#fff}
+.buy-row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.qty{display:flex;align-items:center;gap:6px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:6px}
+.qty button{width:34px;height:34px;border:0;background:none;font-size:18px;font-weight:700;cursor:pointer;border-radius:8px}
+.qty button:hover{background:var(--sand)}.qty span{min-width:28px;text-align:center;font-weight:600}
+.facts{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 20px;display:grid;gap:10px;font-size:14px}
+.facts div{display:flex;justify-content:space-between;gap:16px}.facts dt{color:var(--gray)}.facts dd{font-weight:600;text-align:right}
+.tabbar{display:flex;gap:32px;border-bottom:1px solid var(--line);overflow-x:auto}
+.tabbar button{background:none;border:0;padding:0 0 12px;font-weight:700;color:var(--gray);cursor:pointer;border-bottom:3px solid transparent;margin-bottom:-1px;white-space:nowrap}
+.tabbar button.on{color:var(--black);border-color:var(--red)}
+.tabpanel{padding:24px 0 8px;max-width:760px}
+
+/* корзина */
+.cart-grid{display:grid;grid-template-columns:1fr 400px;gap:32px;padding:16px 0 56px;align-items:start}
+.panel{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px;display:grid;gap:16px;justify-items:start}
+.panel>*{max-width:100%}.panel h2{font-size:20px}
+#order,.summary{justify-items:stretch}
+.item{display:grid;grid-template-columns:96px 1fr auto auto;gap:20px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px;margin-bottom:16px}
+.thumb{background:var(--sand);border-radius:12px;height:96px;display:grid;place-items:center}
+.thumb .tub{--h:70px}
+.item h3{font-size:16px;font-weight:600}.item h3 a:hover{color:var(--red)}
+.rm{background:none;border:0;color:var(--gray);font-size:13px;cursor:pointer;text-decoration:underline;padding:0}.rm:hover{color:var(--red)}
+.sum{font-size:20px;font-weight:700;min-width:100px;text-align:right}
+.summary{position:sticky;top:96px}
+.row{display:flex;justify-content:space-between;font-size:14px}.row b{font-weight:600}
+.row.total{font-size:16px;font-weight:700;align-items:center}.row.total b{font-size:28px;font-weight:800}
+.promo{display:flex;gap:8px}.promo input{flex:1;min-width:0;background:var(--bg);border:0;border-radius:10px;padding:10px 14px;font-size:14px}
+
+/* аккаунт, формы, инфо-страницы */
+.auth{max-width:480px;margin:40px auto 64px;justify-items:stretch}.auth h1{font-size:32px}
+.err{color:var(--red);font-size:13px;font-weight:600;min-height:1em}.err a{text-decoration:underline}
+.check{display:flex;gap:10px;align-items:flex-start;font-size:13px;cursor:pointer}.check input{accent-color:var(--red);width:18px;height:18px;flex:none}
+p.alt{font-size:14px;text-align:center}p.alt a,.hint a,.panel p a{color:var(--red);font-weight:600;text-decoration:underline}
+.hint{font-size:14px;color:var(--gray);margin-bottom:16px}
+.login-link{font-size:15px;font-weight:600}.login-link:hover{color:var(--red)}
+textarea{background:var(--bg);border:1px solid transparent;border-radius:10px;padding:13px 16px;font-size:14px;color:var(--ink);resize:vertical}
+.info-page{max-width:760px;padding-bottom:56px}.info-page section{margin-bottom:32px}.info-page h1{margin-bottom:12px}.info-page p{margin-bottom:12px}.info-page #ask{justify-items:stretch}
+.perks a{display:block}.perks a:hover b{color:var(--red)}
+#orders{display:grid;gap:12px;width:100%}
+/* категории, пункты выдачи */
+.cat-hero{background:var(--black);color:#fff;padding-bottom:44px}.cat-hero .crumbs{color:#b9b4b0}.cat-hero .crumbs a:hover{color:#fff}
+.cat-hero p:not(.crumbs){color:#cfcac6;font-size:18px;max-width:40em;margin-top:12px}
+.catpage .toolbar{margin-top:28px}.catpage .grid{margin-bottom:40px}
+.tip{margin-bottom:32px;max-width:760px}.tip h2{font-size:22px;margin-bottom:8px}.tip.panel{justify-items:start}
+.more-wrap{padding-bottom:56px}
+.card-body .buy s{color:var(--gray);font-size:13px;font-weight:500}
+.lead{max-width:40em;margin:8px 0 24px;color:var(--gray)}
+.pt-filters{align-items:flex-end}.pt-filters .field input{min-width:240px;background:#fff;border-color:var(--line)}.pt-filters .field select{background:#fff;border-color:var(--line)}
+.seg{display:flex;gap:8px;flex-wrap:wrap}.seg label{position:relative;border:1px solid var(--line);background:#fff;border-radius:10px;padding:11px 16px;font-size:13px;font-weight:600;cursor:pointer}
+.seg input{position:absolute;opacity:0;inset:0;cursor:pointer}.seg label:has(input:checked){background:var(--black);border-color:var(--black);color:#fff}.seg label:has(input:focus-visible){outline:3px solid var(--red);outline-offset:2px}
+.chosen{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;background:var(--black);color:#fff;border-radius:14px;padding:14px 20px;margin-bottom:20px;font-size:14px}
+.points{grid-template-columns:repeat(auto-fill,minmax(300px,1fr));margin-top:12px;padding-bottom:56px}
+.point{background:#fff;border:2px solid var(--line);border-radius:16px;padding:20px;display:grid;gap:6px;align-content:start;justify-items:start}
+.point.on{border-color:var(--red)}.point h3{font-size:18px}.point .badge{position:static;background:var(--black)}.point .btn{margin-top:10px}
+.point-box{display:grid;gap:6px;justify-items:start;background:var(--bg);border-radius:12px;padding:16px}
+.info-page p a{color:var(--red);font-weight:600;text-decoration:underline}
+/* подвал */
+.site-f{background:var(--black);color:#fff}
+.foot{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px;padding:56px 24px 32px}
+.foot h2{color:var(--red-l);font-size:14px;margin-bottom:12px}
+.foot a,.foot p{display:block;font-size:14px;color:#d6d1cd;margin-bottom:8px}.foot a:hover{color:#fff}
+.foot .logo{display:flex;color:#fff;margin-bottom:12px}
+.copy{border-top:1px solid var(--red-d);padding:20px 24px;font-size:12px;color:#a8a39f}
+
+#toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);background:var(--black);color:#fff;padding:12px 22px;border-radius:12px;font-size:14px;font-weight:600;opacity:0;pointer-events:none;transition:.25s;z-index:20}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+@media (prefers-reduced-motion:reduce){#toast,.cat{transition:none}}
+
+@media (max-width:900px){
+.hero .wrap,.product,.shop,.cart-grid,.foot{grid-template-columns:1fr}
+.hero h1{font-size:40px}.hero-art{height:320px}.gallery{min-height:380px}
+.bar{flex-wrap:wrap;gap:12px 20px;padding:12px 24px}.bar nav{order:3;width:100%;overflow-x:auto;margin:0;white-space:nowrap}
+.search{display:none}.cart-link{margin-left:auto}
+.summary{position:static}.item{grid-template-columns:72px 1fr;}.item .qty,.item .sum{grid-column:2;justify-self:start;text-align:left}
+.thumb{height:72px}.thumb .tub{--h:50px}}
+
+
+/* ---- адаптивность (pr3): планшет, телефон, узкий телефон ---- */
+html{-webkit-text-size-adjust:100%}
+
+/* элементы сеток могут сжиматься: иначе длинный select или текст растягивает колонку шире экрана */
+.cart-grid>*,.product>*,.shop>*,.hero .wrap>*{min-width:0}
+.field select,.field input,.field textarea{width:100%;min-width:0}
+.panel{grid-template-columns:minmax(0,1fr)}   /* единственная колонка панели может сжиматься */
+
+/* до 900px: крупнее зоны нажатия на сенсорных экранах */
+@media (max-width:900px){
+.qty button{width:40px;height:40px}
+.chip{padding:11px 16px}
+.seg label{padding:13px 16px}
+.filters label{padding:6px 0}
+}
+
+/* до 600px: телефоны */
+@media (max-width:600px){
+.wrap{padding:0 16px}
+h1{font-size:30px}
+h2{font-size:24px}
+.hero .wrap{padding-top:40px;padding-bottom:40px}
+.hero h1{font-size:32px}
+.hero p{font-size:16px;margin-bottom:24px}
+.hero-art{display:none}               /* декоративная картинка на телефоне не нужна */
+.hero .actions .btn{flex:1 1 100%}
+.sec{padding:36px 0}
+.sec-head{flex-wrap:wrap;gap:8px}
+.bar{padding:10px 16px}
+.logo{font-size:20px}
+.logo i{width:32px;height:32px;font-size:16px}
+.info h1{font-size:28px}
+.price b{font-size:32px}
+.gallery{min-height:300px}
+.panel{padding:16px}
+.auth{margin:24px auto 40px}
+.auth h1{font-size:26px}
+.info-page,.points{padding-bottom:40px}
+.points{grid-template-columns:1fr}      /* minmax(300px) не помещается на 320px */
+.pt-filters .field,.pt-filters .field input,.pt-filters .field select{width:100%;min-width:0}
+.toolbar{align-items:stretch}
+.shop{gap:24px;padding-bottom:40px}
+.cart-grid{gap:24px;padding-bottom:40px}
+.foot{padding:40px 16px 24px;gap:28px}
+.copy{padding:16px}
+.buy-row .btn{flex:1 1 100%}
+.facts div{flex-direction:column;gap:2px}
+.facts dd{text-align:left}
+}
+
+/* до 380px: узкие телефоны (iPhone SE и похожие) */
+@media (max-width:380px){
+.hero h1{font-size:28px}
+.card-img{height:200px}
+.item{grid-template-columns:1fr;justify-items:start}
+.item .thumb{width:100%}
+.item .qty,.item .sum{grid-column:1}
+.row.total b{font-size:24px}
+}
+
+
+/* ---- ошибки проверки форм (pr5) ---- */
+.field-err{color:var(--red);font-size:12px;font-weight:600;line-height:1.3}
+.field-err:empty{display:none}
+.check+.field-err{margin-top:-8px}
+
+
+/* ---- React-клиент: дополнения ---- */
+.state{padding:48px 0;color:var(--gray);text-align:center}
+.state .btn{margin-top:12px}
+.crumbs span.sep{margin:0 4px}
+.tabbar button[aria-selected=true]{color:var(--black);border-color:var(--red)}
+.table-wrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:16px}
+.table{width:100%;border-collapse:collapse;font-size:14px}
+.table th,.table td{padding:12px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.table th{font-size:12px;color:var(--gray);text-transform:uppercase;letter-spacing:.04em}
+.table tr:last-child td{border-bottom:0}
+.table select{border:1px solid var(--line);border-radius:8px;padding:6px 8px;background:#fff}
+.staff{display:grid;gap:20px;padding-bottom:56px}
+
+#root{display:contents}
+
+
+/* ---- удобство и доступность (работа 12) ---- */
+.sr-only{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.skip-link{position:absolute;left:-9999px;top:8px;z-index:100;background:#fff;color:var(--black);font-weight:700;padding:12px 18px;border-radius:12px;border:2px solid var(--red)}
+.skip-link:focus{left:16px}
+/* зоны нажатия не меньше 24x24 px (WCAG 2.2, критерий 2.5.8) */
+.bar nav a,.login-link{padding:8px 4px}
+.card h3 a,.item h3 a{display:block;padding:3px 0}
+.rm{padding:6px 0}
+.foot a{padding:3px 0}
+.crumbs a{display:inline-block;padding:4px 0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}

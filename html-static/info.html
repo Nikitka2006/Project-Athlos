@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Доставка, оплата и возврат — Athlos</title>
+</head>
+<body>
+  <header>
+    <p><a href="index.html"><strong>ATHLOS</strong></a> — спортивное питание с греческим характером</p>
+    <nav aria-label="Основное меню">
+      <ul>
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="catalog.html">Каталог</a></li>
+        <li><a href="points.html">Пункты выдачи и залы</a></li>
+        <li><a href="info.html" aria-current="page">Доставка и оплата</a></li>
+        <li><a href="cart.html">Корзина</a></li>
+        <li><a href="login.html">Вход</a></li>
+        <li><a href="register.html">Регистрация</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <nav aria-label="Хлебные крошки"><ol><li><a href="index.html">Главная</a></li><li aria-current="page">Доставка, оплата и возврат</li></ol></nav>
+    <section id="delivery">
+      <h1>Доставка и оплата</h1>
+      <p>Курьер привозит заказ на следующий день. Стоимость доставки 300 ₽, а при заказе от 3 000 ₽ она бесплатная. Заказ можно бесплатно забрать в <a href="points.html">пункте выдачи или зале-партнёре</a>.</p>
+      <table>
+        <caption>Способы получения</caption>
+        <thead><tr><th scope="col">Способ</th><th scope="col">Стоимость</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Курьер</th><td>300 ₽, бесплатно при заказе от 3 000 ₽</td></tr>
+          <tr><th scope="row">Пункт выдачи или зал-партнёр</th><td>Бесплатно</td></tr>
+        </tbody>
+      </table>
+      <p>Оплатить можно картой на сайте или при получении.</p>
+    </section>
+
+    <section id="returns">
+      <h2>Возврат</h2>
+      <p>Непрошедшие срок годности товары в закрытой упаковке можно вернуть в течение 14 дней. Напишите нам через форму ниже или на <a href="mailto:hello@athlos.shop">hello@athlos.shop</a>.</p>
+    </section>
+
+    <form action="info.html" method="post">
+      <h2>Задать вопрос</h2>
+      <p><label for="fullname">Имя</label><br>
+      <input id="fullname" name="fullname" type="text" required autocomplete="name"></p>
+      <p><label for="email">Электронная почта</label><br>
+      <input id="email" name="email" type="email" required autocomplete="email"></p>
+      <p><label for="msg">Сообщение</label><br>
+      <textarea id="msg" name="msg" rows="4" cols="40" required minlength="10"></textarea></p>
+      <p><button type="submit">Отправить</button></p>
+    </form>
+  </main>
+  <footer>
+    <h2>Контакты</h2>
+    <p><a href="tel:+78000000000">+7 (800) 000-00-00</a><br>
+    <a href="mailto:hello@athlos.shop">hello@athlos.shop</a><br>
+    Ежедневно, 9:00–21:00</p>
+    <p>© 2026 Athlos. Учебный проект интернет-магазина спортивного питания.</p>
+  </footer>
+</body>
+</html>

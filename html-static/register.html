@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Регистрация — Athlos</title>
+</head>
+<body>
+  <header>
+    <p><a href="index.html"><strong>ATHLOS</strong></a> — спортивное питание с греческим характером</p>
+    <nav aria-label="Основное меню">
+      <ul>
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="catalog.html">Каталог</a></li>
+        <li><a href="points.html">Пункты выдачи и залы</a></li>
+        <li><a href="info.html">Доставка и оплата</a></li>
+        <li><a href="cart.html">Корзина</a></li>
+        <li><a href="login.html">Вход</a></li>
+        <li><a href="register.html" aria-current="page">Регистрация</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <h1>Регистрация</h1>
+    <p>Создайте аккаунт, чтобы быстрее оформлять заказы и видеть их историю.</p>
+    <form action="register.html" method="post">
+      <p><label for="fullname">Имя и фамилия</label><br>
+      <input id="fullname" name="fullname" type="text" required autocomplete="name"></p>
+      <p><label for="email">Электронная почта</label><br>
+      <input id="email" name="email" type="email" required autocomplete="email"></p>
+      <p><label for="phone">Телефон</label><br>
+      <input id="phone" name="phone" type="tel" required pattern="[0-9+\(\)\s\-]{10,}" autocomplete="tel"></p>
+      <p><label for="pass">Пароль (не короче 8 символов)</label><br>
+      <input id="pass" name="pass" type="password" required minlength="8" autocomplete="new-password"></p>
+      <p><label for="pass2">Повторите пароль</label><br>
+      <input id="pass2" name="pass2" type="password" required minlength="8" autocomplete="new-password"></p>
+      <p><label><input type="checkbox" name="agree" required> Согласен на обработку персональных данных</label></p>
+      <p><button type="submit">Создать аккаунт</button></p>
+      <p>Уже есть аккаунт? <a href="login.html">Войти</a></p>
+    </form>
+  </main>
+  <footer>
+    <h2>Контакты</h2>
+    <p><a href="tel:+78000000000">+7 (800) 000-00-00</a><br>
+    <a href="mailto:hello@athlos.shop">hello@athlos.shop</a><br>
+    Ежедневно, 9:00–21:00</p>
+    <p>© 2026 Athlos. Учебный проект интернет-магазина спортивного питания.</p>
+  </footer>
+</body>
+</html>

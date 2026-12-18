@@ -1,0 +1,40 @@
+# Автоматическая проверка при каждой отправке изменений на GitHub: сборка и тесты.
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: "Клиент: установка и сборка"
+        run: |
+          npm --prefix client install
+          npm --prefix client run build
+      - name: "Сервер: установка и тесты"
+        run: |
+          npm --prefix server install
+          npm --prefix server test
+      - name: "Клиент: модульные тесты"
+        run: npm --prefix client test
+      - name: Матрица трассировки требований
+        run: node tools/trace.mjs
+
+  docker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Сборка образа и запуск вместе с базой
+        run: |
+          docker compose up --build -d
+          for i in $(seq 1 30); do curl -fs http://localhost:3000/api/health && break; sleep 2; done
+          node tools/smoke.mjs http://localhost:3000
+      - name: Логи при ошибке
+        if: failure()
+        run: docker compose logs

@@ -1,0 +1,11 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/style.css"><title>Каталог — Athlos</title></head>
+<body data-page="catalog"><main class="wrap">
+<p class="crumbs"><a href="index.html">Главная</a> / <a href="catalog.html">Каталог</a><span id="crumb"></span></p>
+<div class="toolbar"><div><h1 id="title">Каталог</h1><small id="count"></small></div>
+<label class="field">Сортировка<select id="sort"><option value="pop">По популярности</option><option value="asc">Сначала дешёвые</option><option value="desc">Сначала дорогие</option><option value="rate">По рейтингу</option></select></label></div>
+<div class="shop"><form class="filters" id="filters">
+<div><h4>Категория</h4><div id="f-cat"></div></div>
+<div><h4>Цена, ₽</h4><div class="range"><input name="min" type="number" min="0" placeholder="от 500" aria-label="Цена от"><input name="max" type="number" min="0" placeholder="до 7 000" aria-label="Цена до"></div></div>
+<div><h4>Бренд</h4><div id="f-brand"></div></div>
+<button type="reset" class="btn ghost sm">Сбросить фильтры</button></form>
+<div class="grid" id="grid"></div></div></main><script src="js/data.js"></script><script src="js/main.js"></script></body></html>

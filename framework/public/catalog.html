@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Каталог — Athlos</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tailwind.css">
+</head>
+<body class="flex min-h-screen flex-col bg-paper font-sans text-base text-ink">
+<header class="sticky top-0 z-10 border-b border-line bg-white">
+  <div class="mx-auto flex min-h-[76px] max-w-[1296px] items-center gap-4 px-4 sm:px-6 lg:gap-7">
+    <a href="index.html" class="flex items-center gap-2.5 text-xl font-extrabold tracking-[.12em] sm:text-2xl focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-brand">
+      <i class="grid size-8 place-items-center rounded-full bg-brand text-base font-bold not-italic text-white">A</i>ATHLOS
+    </a>
+    <nav aria-label="Основное меню" class="hidden items-center gap-1 lg:flex"><a href="catalog.html" class="rounded-lg px-2 py-1.5 text-sm font-semibold hover:text-brand focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-brand">Каталог</a><a href="catalog.html#protein" class="rounded-lg px-2 py-1.5 text-sm font-semibold hover:text-brand focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-brand">Протеин</a><a href="catalog.html#creatine" class="rounded-lg px-2 py-1.5 text-sm font-semibold hover:text-brand focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-brand">Креатин</a><a href="catalog.html#amino" class="rounded-lg px-2 py-1.5 text-sm font-semibold hover:text-brand focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-brand">Аминокислоты</a><a href="catalog.html#vitamins" class="rounded-lg px-2 py-1.5 text-sm font-semibold hover:text-brand focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-brand">Витамины</a><a href="catalog.html#sale" class="rounded-lg px-2 py-1.5 text-sm font-semibold hover:text-brand focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-brand">Акции</a></nav>
+    <a href="catalog.html" class="ml-auto hidden rounded-full bg-night px-4 py-2.5 text-sm font-semibold whitespace-nowrap text-white sm:block focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-brand">Корзина · 0</a>
+    <details class="relative ml-auto sm:ml-0 lg:hidden">
+      <summary class="cursor-pointer list-none rounded-lg border border-line px-3 py-2 text-sm font-semibold marker:hidden focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-brand">Меню</summary>
+      <nav aria-label="Меню для телефона" class="absolute right-0 top-full mt-2 w-64 rounded-2xl border border-line bg-white p-2 shadow-lg"><a href="catalog.html" class="block rounded-lg px-3 py-2.5 font-semibold hover:bg-sand focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-brand">Каталог</a><a href="catalog.html#protein" class="block rounded-lg px-3 py-2.5 font-semibold hover:bg-sand focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-brand">Протеин</a><a href="catalog.html#creatine" class="block rounded-lg px-3 py-2.5 font-semibold hover:bg-sand focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-brand">Креатин</a><a href="catalog.html#amino" class="block rounded-lg px-3 py-2.5 font-semibold hover:bg-sand focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-brand">Аминокислоты</a><a href="catalog.html#vitamins" class="block rounded-lg px-3 py-2.5 font-semibold hover:bg-sand focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-brand">Витамины</a><a href="catalog.html#sale" class="block rounded-lg px-3 py-2.5 font-semibold hover:bg-sand focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-brand">Акции</a></nav>
+    </details>
+  </div>
+</header>
+<main class="w-full flex-1">
+<div class="mx-auto max-w-[1296px] px-4 pb-14 sm:px-6">
+  <p class="py-5 text-sm text-muted"><a href="index.html" class="hover:text-brand">Главная</a> / Каталог</p>
+  <div class="mb-6 flex flex-wrap items-end justify-between gap-4">
+    <div><h1 class="text-3xl font-extrabold sm:text-[40px] sm:leading-[1.15]">Каталог</h1><small class="text-sm text-muted">12 товаров</small></div>
+    <label class="grid gap-1.5 text-sm font-semibold text-muted">Сортировка
+      <select class="rounded-xl border border-line bg-white px-3.5 py-2.5 font-normal text-ink focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-brand"><option>По популярности</option><option>Сначала дешёвые</option><option>Сначала дорогие</option><option>По рейтингу</option></select>
+    </label>
+  </div>
+  <div class="grid gap-6 lg:grid-cols-[260px_1fr] lg:gap-8">
+    <form class="grid content-start gap-6 rounded-2xl border border-line bg-white px-5 py-6" aria-label="Фильтры">
+      <div class="grid gap-2.5"><h4 class="text-sm font-bold">Категория</h4><label class="flex items-center gap-2.5 text-sm"><input type="radio" name="cat" class="size-4 accent-brand" checked>Все</label><label class="flex items-center gap-2.5 text-sm"><input type="radio" name="cat" class="size-4 accent-brand">Протеин</label><label class="flex items-center gap-2.5 text-sm"><input type="radio" name="cat" class="size-4 accent-brand">Креатин</label><label class="flex items-center gap-2.5 text-sm"><input type="radio" name="cat" class="size-4 accent-brand">Аминокислоты</label><label class="flex items-center gap-2.5 text-sm"><input type="radio" name="cat" class="size-4 accent-brand">Витамины</label></div>
+      <div class="grid gap-2.5"><h4 class="text-sm font-bold">Цена, ₽</h4><div class="grid grid-cols-2 gap-2"><input type="number" min="0" placeholder="от 500" aria-label="Цена от" class="min-w-0 rounded-xl border border-line px-3 py-2.5 text-sm focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-brand"><input type="number" min="0" placeholder="до 7 000" aria-label="Цена до" class="min-w-0 rounded-xl border border-line px-3 py-2.5 text-sm focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-brand"></div></div>
+      <div class="grid gap-2.5"><h4 class="text-sm font-bold">Бренд</h4><label class="flex items-center gap-2.5 text-sm"><input type="checkbox" name="brand" class="size-4 accent-brand">Olympus</label><label class="flex items-center gap-2.5 text-sm"><input type="checkbox" name="brand" class="size-4 accent-brand">Zeus</label><label class="flex items-center gap-2.5 text-sm"><input type="checkbox" name="brand" class="size-4 accent-brand">Delphi</label><label class="flex items-center gap-2.5 text-sm"><input type="checkbox" name="brand" class="size-4 accent-brand">Titan</label><label class="flex items-center gap-2.5 text-sm"><input type="checkbox" name="brand" class="size-4 accent-brand">Hermes</label><label class="flex items-center gap-2.5 text-sm"><input type="checkbox" name="brand" class="size-4 accent-brand">Ares</label><label class="flex items-center gap-2.5 text-sm"><input type="checkbox" name="brand" class="size-4 accent-brand">Apollo</label><label class="flex items-center gap-2.5 text-sm"><input type="checkbox" name="brand" class="size-4 accent-brand">Nectar</label></div>
+      <button type="reset" class="rounded-xl border-2 border-night px-4 py-2.5 text-sm font-bold hover:bg-night hover:text-white focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-brand">Сбросить фильтры</button>
+    </form>
+    <div class="grid content-start gap-5 sm:grid-cols-2 xl:grid-cols-3">
+      <article class="flex flex-col overflow-hidden rounded-2xl border border-line bg-white">
+  <a href="catalog.html" class="relative grid h-52 place-items-center bg-sand sm:h-60 focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-brand"><span class="absolute left-3.5 top-3.5 rounded-lg bg-brand px-2.5 py-1 text-[11px] font-bold text-white">ХИТ</span><div class="tub" style="--h:170px"><span>ATHLOS</span></div></a>
+  <div class="flex flex-1 flex-col gap-1 p-5">
+    <small class="text-xs text-muted">Протеин</small>
+    <h3 class="text-base font-bold leading-snug"><a href="catalog.html" class="hover:text-brand">Olympus Whey Isolate 900 г</a></h3>
+    <div class="text-sm text-muted">★ 4.8 · 126 отзывов</div>
+    <div class="mt-auto flex flex-wrap items-center justify-between gap-2 pt-3">
+      <span><b class="text-xl">3 490 ₽</b> <s class="text-sm text-muted">3 880 ₽</s></span>
+      <button type="button" class="rounded-xl bg-brand px-4 py-2.5 text-sm font-bold text-white hover:bg-brand-dark focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-brand">В корзину</button>
+    </div>
+  </div>
+</article>
+      <article class="flex flex-col overflow-hidden rounded-2xl border border-line bg-white">
+  <a href="catalog.html" class="relative grid h-52 place-items-center bg-sand sm:h-60 focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-brand"><div class="tub" style="--h:170px"><span>ATHLOS</span></div></a>
+  <div class="flex flex-1 flex-col gap-1 p-5">
+    <small class="text-xs text-muted">Протеин</small>
+    <h3 class="text-base font-bold leading-snug"><a href="catalog.html" class="hover:text-brand">Olympus Casein Night 900 г</a></h3>
+    <div class="text-sm text-muted">★ 4.7 · 74 отзывов</div>
+    <div class="mt-auto flex flex-wrap items-center justify-between gap-2 pt-3">
+      <span><b class="text-xl">3 190 ₽</b></span>
+      <button type="button" class="rounded-xl bg-brand px-4 py-2.5 text-sm font-bold text-white hover:bg-brand-dark focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-brand">В корзину</button>
+    </div>
+  </div>
+</article>
+      <article class="flex flex-col overflow-hidden rounded-2xl border border-line bg-white">
+  <a href="catalog.html" class="relative grid h-52 place-items-center bg-sand sm:h-60 focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-brand"><span class="absolute left-3.5 top-3.5 rounded-lg bg-brand px-2.5 py-1 text-[11px] font-bold text-white">НОВИНКА</span><div class="tub" style="--h:170px"><span>ATHLOS</span></div></a>
+  <div class="flex flex-1 flex-col gap-1 p-5">
+    <small class="text-xs text-muted">Протеин</small>
+    <h3 class="text-base font-bold leading-snug"><a href="catalog.html" class="hover:text-brand">Zeus Mass Gainer 2 кг</a></h3>
+    <div class="text-sm text-muted">★ 4.6 · 58 отзывов</div>
+    <div class="mt-auto flex flex-wrap items-center justify-between gap-2 pt-3">
+      <span><b class="text-xl">2 790 ₽</b></span>
+      <button type="button" class="rounded-xl bg-brand px-4 py-2.5 text-sm font-bold text-white hover:bg-brand-dark focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-brand">В корзину</button>
+    </div>
+  </div>
+</article>
+      <article class="flex flex-col overflow-hidden rounded-2xl border border-line bg-white">
+  <a href="catalog.html" class="relative grid h-52 place-items-center bg-sand sm:h-60 focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-brand"><div class="tub" style="--h:170px"><span>ATHLOS</span></div></a>
+  <div class="flex flex-1 flex-col gap-1 p-5">
+    <small class="text-xs text-muted">Протеин</small>
+    <h3 class="text-base font-bold leading-snug"><a href="catalog.html" class="hover:text-brand">Delphi Protein Bar 12 шт.</a></h3>
+    <div class="text-sm text-muted">★ 4.5 · 87 отзывов</div>
+    <div class="mt-auto flex flex-wrap items-center justify-between gap-2 pt-3">
+      <span><b class="text-xl">1 490 ₽</b></span>
+      <button type="button" class="rounded-xl bg-brand px-4 py-2.5 text-sm font-bold text-white hover:bg-brand-dark focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-brand">В корзину</button>
+    </div>
+  </div>
+</article>
+      <article class="flex flex-col overflow-hidden rounded-2xl border border-line bg-white">
+  <a href="catalog.html" class="relative grid h-52 place-items-center bg-sand sm:h-60 focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-brand"><span class="absolute left-3.5 top-3.5 rounded-lg bg-brand px-2.5 py-1 text-[11px] font-bold text-white">ХИТ</span><div class="tub" style="--h:170px"><span>ATHLOS</span></div></a>
+  <div class="flex flex-1 flex-col gap-1 p-5">
+    <small class="text-xs text-muted">Креатин</small>
+    <h3 class="text-base font-bold leading-snug"><a href="catalog.html" class="hover:text-brand">Titan Creatine Monohydrate 300 г</a></h3>
+    <div class="text-sm text-muted">★ 4.9 · 214 отзывов</div>
+    <div class="mt-auto flex flex-wrap items-center justify-between gap-2 pt-3">
+      <span><b class="text-xl">1 290 ₽</b></span>
+      <button type="button" class="rounded-xl bg-brand px-4 py-2.5 text-sm font-bold text-white hover:bg-brand-dark focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-brand">В корзину</button>
+    </div>
+  </div>
+</article>
+      <article class="flex flex-col overflow-hidden rounded-2xl border border-line bg-white">
+  <a href="catalog.html" class="relative grid h-52 place-items-center bg-sand sm:h-60 focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-brand"><span class="absolute left-3.5 top-3.5 rounded-lg bg-brand px-2.5 py-1 text-[11px] font-bold text-white">−15%</span><div class="tub" style="--h:170px"><span>ATHLOS</span></div></a>
+  <div class="flex flex-1 flex-col gap-1 p-5">
+    <small class="text-xs text-muted">Креатин</small>
+    <h3 class="text-base font-bold leading-snug"><a href="catalog.html" class="hover:text-brand">Titan Creatine Caps 120 капс.</a></h3>
+    <div class="text-sm text-muted">★ 4.7 · 63 отзывов</div>
+    <div class="mt-auto flex flex-wrap items-center justify-between gap-2 pt-3">
+      <span><b class="text-xl">1 190 ₽</b> <s class="text-sm text-muted">1 400 ₽</s></span>
+      <button type="button" class="rounded-xl bg-brand px-4 py-2.5 text-sm font-bold text-white hover:bg-brand-dark focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-brand">В корзину</button>
+    </div>
+  </div>
+</article>
+      <article class="flex flex-col overflow-hidden rounded-2xl border border-line bg-white">
+  <a href="catalog.html" class="relative grid h-52 place-items-center bg-sand sm:h-60 focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-brand"><span class="absolute left-3.5 top-3.5 rounded-lg bg-brand px-2.5 py-1 text-[11px] font-bold text-white">НОВИНКА</span><div class="tub" style="--h:170px"><span>ATHLOS</span></div></a>
+  <div class="flex flex-1 flex-col gap-1 p-5">
+    <small class="text-xs text-muted">Аминокислоты</small>
+    <h3 class="text-base font-bold leading-snug"><a href="catalog.html" class="hover:text-brand">Hermes BCAA 2:1:1 400 г</a></h3>
+    <div class="text-sm text-muted">★ 4.7 · 98 отзывов</div>
+    <div class="mt-auto flex flex-wrap items-center justify-between gap-2 pt-3">
+      <span><b class="text-xl">1 890 ₽</b></span>
+      <button type="button" class="rounded-xl bg-brand px-4 py-2.5 text-sm font-bold text-white hover:bg-brand-dark focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-brand">В корзину</button>
+    </div>
+  </div>
+</article>
+      <article class="flex flex-col overflow-hidden rounded-2xl border border-line bg-white">
+  <a href="catalog.html" class="relative grid h-52 place-items-center bg-sand sm:h-60 focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-brand"><div class="tub" style="--h:170px"><span>ATHLOS</span></div></a>
+  <div class="flex flex-1 flex-col gap-1 p-5">
+    <small class="text-xs text-muted">Аминокислоты</small>
+    <h3 class="text-base font-bold leading-snug"><a href="catalog.html" class="hover:text-brand">Hermes Glutamine 300 г</a></h3>
+    <div class="text-sm text-muted">★ 4.6 · 45 отзывов</div>
+    <div class="mt-auto flex flex-wrap items-center justify-between gap-2 pt-3">
+      <span><b class="text-xl">1 590 ₽</b></span>
+      <button type="button" class="rounded-xl bg-brand px-4 py-2.5 text-sm font-bold text-white hover:bg-brand-dark focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-brand">В корзину</button>
+    </div>
+  </div>
+</article>
+      <article class="flex flex-col overflow-hidden rounded-2xl border border-line bg-white">
+  <a href="catalog.html" class="relative grid h-52 place-items-center bg-sand sm:h-60 focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-brand"><span class="absolute left-3.5 top-3.5 rounded-lg bg-brand px-2.5 py-1 text-[11px] font-bold text-white">ХИТ</span><div class="tub" style="--h:170px"><span>ATHLOS</span></div></a>
+  <div class="flex flex-1 flex-col gap-1 p-5">
+    <small class="text-xs text-muted">Аминокислоты</small>
+    <h3 class="text-base font-bold leading-snug"><a href="catalog.html" class="hover:text-brand">Ares Pre-Workout 300 г</a></h3>
+    <div class="text-sm text-muted">★ 4.5 · 112 отзывов</div>
+    <div class="mt-auto flex flex-wrap items-center justify-between gap-2 pt-3">
+      <span><b class="text-xl">2 190 ₽</b></span>
+      <button type="button" class="rounded-xl bg-brand px-4 py-2.5 text-sm font-bold text-white hover:bg-brand-dark focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-brand">В корзину</button>
+    </div>
+  </div>
+</article>
+      <article class="flex flex-col overflow-hidden rounded-2xl border border-line bg-white">
+  <a href="catalog.html" class="relative grid h-52 place-items-center bg-sand sm:h-60 focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-brand"><span class="absolute left-3.5 top-3.5 rounded-lg bg-brand px-2.5 py-1 text-[11px] font-bold text-white">−15%</span><div class="tub" style="--h:170px"><span>ATHLOS</span></div></a>
+  <div class="flex flex-1 flex-col gap-1 p-5">
+    <small class="text-xs text-muted">Витамины</small>
+    <h3 class="text-base font-bold leading-snug"><a href="catalog.html" class="hover:text-brand">Apollo Multivitamin 90 капс.</a></h3>
+    <div class="text-sm text-muted">★ 4.8 · 156 отзывов</div>
+    <div class="mt-auto flex flex-wrap items-center justify-between gap-2 pt-3">
+      <span><b class="text-xl">1 190 ₽</b> <s class="text-sm text-muted">1 400 ₽</s></span>
+      <button type="button" class="rounded-xl bg-brand px-4 py-2.5 text-sm font-bold text-white hover:bg-brand-dark focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-brand">В корзину</button>
+    </div>
+  </div>
+</article>
+      <article class="flex flex-col overflow-hidden rounded-2xl border border-line bg-white">
+  <a href="catalog.html" class="relative grid h-52 place-items-center bg-sand sm:h-60 focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-brand"><div class="tub" style="--h:170px"><span>ATHLOS</span></div></a>
+  <div class="flex flex-1 flex-col gap-1 p-5">
+    <small class="text-xs text-muted">Витамины</small>
+    <h3 class="text-base font-bold leading-snug"><a href="catalog.html" class="hover:text-brand">Nectar Omega-3 120 капс.</a></h3>
+    <div class="text-sm text-muted">★ 4.8 · 132 отзывов</div>
+    <div class="mt-auto flex flex-wrap items-center justify-between gap-2 pt-3">
+      <span><b class="text-xl">1 490 ₽</b></span>
+      <button type="button" class="rounded-xl bg-brand px-4 py-2.5 text-sm font-bold text-white hover:bg-brand-dark focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-brand">В корзину</button>
+    </div>
+  </div>
+</article>
+      <article class="flex flex-col overflow-hidden rounded-2xl border border-line bg-white">
+  <a href="catalog.html" class="relative grid h-52 place-items-center bg-sand sm:h-60 focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-brand"><div class="tub" style="--h:170px"><span>ATHLOS</span></div></a>
+  <div class="flex flex-1 flex-col gap-1 p-5">
+    <small class="text-xs text-muted">Витамины</small>
+    <h3 class="text-base font-bold leading-snug"><a href="catalog.html" class="hover:text-brand">Apollo Vitamin D3 60 капс.</a></h3>
+    <div class="text-sm text-muted">★ 4.9 · 87 отзывов</div>
+    <div class="mt-auto flex flex-wrap items-center justify-between gap-2 pt-3">
+      <span><b class="text-xl">690 ₽</b></span>
+      <button type="button" class="rounded-xl bg-brand px-4 py-2.5 text-sm font-bold text-white hover:bg-brand-dark focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-brand">В корзину</button>
+    </div>
+  </div>
+</article>
+    </div>
+  </div>
+</div>
+</main>
+<footer class="bg-night text-white">
+  <div class="mx-auto grid max-w-[1296px] gap-10 px-4 pb-8 pt-14 sm:px-6 md:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1fr]">
+    <div><a href="index.html" class="text-2xl font-extrabold tracking-[.12em]">ATHLOS</a><p class="mt-2 text-sm text-[#cfcac6]">Спортивное питание с греческим характером</p></div>
+    <div class="grid content-start gap-2 text-sm"><h4 class="font-bold">Каталог</h4><a class="text-[#cfcac6] hover:text-white" href="catalog.html#protein">Протеин</a><a class="text-[#cfcac6] hover:text-white" href="catalog.html#creatine">Креатин</a><a class="text-[#cfcac6] hover:text-white" href="catalog.html#amino">Аминокислоты</a><a class="text-[#cfcac6] hover:text-white" href="catalog.html#vitamins">Витамины</a></div>
+    <div class="grid content-start gap-2 text-sm"><h4 class="font-bold">Покупателям</h4><a class="text-[#cfcac6] hover:text-white" href="catalog.html">Корзина</a><a class="text-[#cfcac6] hover:text-white" href="catalog.html">Доставка и оплата</a><a class="text-[#cfcac6] hover:text-white" href="catalog.html">Пункты выдачи</a></div>
+    <div class="grid content-start gap-2 text-sm"><h4 class="font-bold">Контакты</h4><a class="text-[#cfcac6] hover:text-white" href="tel:+78000000000">+7 (800) 000-00-00</a><a class="text-[#cfcac6] hover:text-white" href="mailto:hello@athlos.shop">hello@athlos.shop</a><p class="text-[#cfcac6]">Ежедневно, 9:00–21:00</p></div>
+  </div>
+  <div class="mx-auto max-w-[1296px] border-t border-brand-dark px-4 py-5 text-xs text-[#cfcac6] sm:px-6">© 2026 Athlos. Учебный проект интернет-магазина спортивного питания.</div>
+</footer>
+</body>
+</html>

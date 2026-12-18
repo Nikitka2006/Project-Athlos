@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Каталог — Athlos</title>
+</head>
+<body>
+  <header>
+    <p><a href="index.html"><strong>ATHLOS</strong></a> — спортивное питание с греческим характером</p>
+    <nav aria-label="Основное меню">
+      <ul>
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="catalog.html" aria-current="page">Каталог</a></li>
+        <li><a href="points.html">Пункты выдачи и залы</a></li>
+        <li><a href="info.html">Доставка и оплата</a></li>
+        <li><a href="cart.html">Корзина</a></li>
+        <li><a href="login.html">Вход</a></li>
+        <li><a href="register.html">Регистрация</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <nav aria-label="Хлебные крошки"><ol><li><a href="index.html">Главная</a></li><li aria-current="page">Каталог</li></ol></nav>
+    <h1>Каталог</h1>
+    <p>Всего товаров: 12. Подробная карточка на этом этапе сверстана для одного товара — <a href="product.html">Olympus Whey Isolate</a>.</p>
+
+    <form action="catalog.html" method="get" role="search">
+      <h2>Поиск</h2>
+      <p><label for="q">Название или бренд</label><br>
+      <input id="q" name="q" type="search"> <button type="submit">Найти</button></p>
+    </form>
+
+    <form action="catalog.html" method="get">
+      <h2>Фильтры</h2>
+      <fieldset>
+        <legend>Категория</legend>
+        <p><label><input type="radio" name="cat" value="" checked> Все</label>
+        <label><input type="radio" name="cat" value="protein"> Протеин</label>
+        <label><input type="radio" name="cat" value="creatine"> Креатин</label>
+        <label><input type="radio" name="cat" value="amino"> Аминокислоты</label>
+        <label><input type="radio" name="cat" value="vitamins"> Витамины</label></p>
+      </fieldset>
+      <fieldset>
+        <legend>Бренд</legend>
+        <p><label><input type="checkbox" name="brand" value="Olympus"> Olympus</label>
+        <label><input type="checkbox" name="brand" value="Zeus"> Zeus</label>
+        <label><input type="checkbox" name="brand" value="Delphi"> Delphi</label>
+        <label><input type="checkbox" name="brand" value="Titan"> Titan</label>
+        <label><input type="checkbox" name="brand" value="Hermes"> Hermes</label>
+        <label><input type="checkbox" name="brand" value="Ares"> Ares</label>
+        <label><input type="checkbox" name="brand" value="Apollo"> Apollo</label>
+        <label><input type="checkbox" name="brand" value="Nectar"> Nectar</label></p>
+      </fieldset>
+      <fieldset>
+        <legend>Цена, ₽</legend>
+        <p><label for="min">От</label> <input id="min" name="min" type="number" min="0" step="10">
+        <label for="max">До</label> <input id="max" name="max" type="number" min="0" step="10"></p>
+      </fieldset>
+      <p><label for="sort">Сортировка</label><br>
+      <select id="sort" name="sort">
+        <option value="pop">По популярности</option>
+        <option value="asc">Сначала дешёвые</option>
+        <option value="desc">Сначала дорогие</option>
+        <option value="rate">По рейтингу</option>
+      </select></p>
+      <p><button type="submit">Применить</button> <button type="reset">Сбросить</button></p>
+    </form>
+
+    <section id="protein">
+      <h2>Протеин</h2>
+      <p>Изоляты, казеин и гейнеры для набора и сохранения мышечной массы.</p>
+      <table>
+        <caption>Протеин: список товаров</caption>
+        <thead>
+          <tr><th scope="col">Товар</th><th scope="col">Бренд</th><th scope="col">Объём и цена</th><th scope="col">Скидка</th><th scope="col">Рейтинг</th><th scope="col">Вкусы</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row"><a href="product.html">Olympus Whey Isolate</a></th><td>Olympus</td><td>900 г — 3 490 ₽<br>2 кг — 6 890 ₽</td><td>10%</td><td>4.8 (126)</td><td>Шоколад, Ваниль, Клубника</td></tr>
+          <tr><th scope="row">Olympus Casein Night</th><td>Olympus</td><td>900 г — 3 190 ₽</td><td>—</td><td>4.7 (74)</td><td>Шоколад, Ваниль</td></tr>
+          <tr><th scope="row">Zeus Mass Gainer</th><td>Zeus</td><td>2 кг — 2 790 ₽<br>4 кг — 4 990 ₽</td><td>—</td><td>4.6 (58)</td><td>Шоколад, Банан</td></tr>
+          <tr><th scope="row">Delphi Protein Bar</th><td>Delphi</td><td>12 шт. — 1 490 ₽</td><td>—</td><td>4.5 (87)</td><td>Арахис, Карамель</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="creatine">
+      <h2>Креатин</h2>
+      <p>Креатин моногидрат в порошке и капсулах для силы и выносливости.</p>
+      <table>
+        <caption>Креатин: список товаров</caption>
+        <thead>
+          <tr><th scope="col">Товар</th><th scope="col">Бренд</th><th scope="col">Объём и цена</th><th scope="col">Скидка</th><th scope="col">Рейтинг</th><th scope="col">Вкусы</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">Titan Creatine Monohydrate</th><td>Titan</td><td>300 г — 1 290 ₽<br>500 г — 1 890 ₽</td><td>—</td><td>4.9 (214)</td><td>Без вкуса, Лимон</td></tr>
+          <tr><th scope="row">Titan Creatine Caps</th><td>Titan</td><td>120 капс. — 1 190 ₽</td><td>15%</td><td>4.7 (63)</td><td>Без вкуса</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="amino">
+      <h2>Аминокислоты</h2>
+      <p>BCAA, глютамин и предтренировочные комплексы для энергии и восстановления.</p>
+      <table>
+        <caption>Аминокислоты: список товаров</caption>
+        <thead>
+          <tr><th scope="col">Товар</th><th scope="col">Бренд</th><th scope="col">Объём и цена</th><th scope="col">Скидка</th><th scope="col">Рейтинг</th><th scope="col">Вкусы</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">Hermes BCAA 2:1:1</th><td>Hermes</td><td>400 г — 1 890 ₽</td><td>—</td><td>4.7 (98)</td><td>Лимон, Арбуз, Вишня</td></tr>
+          <tr><th scope="row">Hermes Glutamine</th><td>Hermes</td><td>300 г — 1 590 ₽</td><td>—</td><td>4.6 (45)</td><td>Без вкуса</td></tr>
+          <tr><th scope="row">Ares Pre-Workout</th><td>Ares</td><td>300 г — 2 190 ₽</td><td>—</td><td>4.5 (112)</td><td>Кола, Тропик</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="vitamins">
+      <h2>Витамины</h2>
+      <p>Мультивитамины, омега-3 и витамин D для здоровья при регулярных тренировках.</p>
+      <table>
+        <caption>Витамины: список товаров</caption>
+        <thead>
+          <tr><th scope="col">Товар</th><th scope="col">Бренд</th><th scope="col">Объём и цена</th><th scope="col">Скидка</th><th scope="col">Рейтинг</th><th scope="col">Вкусы</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">Apollo Multivitamin</th><td>Apollo</td><td>90 капс. — 1 190 ₽</td><td>15%</td><td>4.8 (156)</td><td>Без вкуса</td></tr>
+          <tr><th scope="row">Nectar Omega-3</th><td>Nectar</td><td>120 капс. — 1 490 ₽</td><td>—</td><td>4.8 (132)</td><td>Без вкуса</td></tr>
+          <tr><th scope="row">Apollo Vitamin D3</th><td>Apollo</td><td>60 капс. — 690 ₽</td><td>—</td><td>4.9 (87)</td><td>Без вкуса</td></tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+  <footer>
+    <h2>Контакты</h2>
+    <p><a href="tel:+78000000000">+7 (800) 000-00-00</a><br>
+    <a href="mailto:hello@athlos.shop">hello@athlos.shop</a><br>
+    Ежедневно, 9:00–21:00</p>
+    <p>© 2026 Athlos. Учебный проект интернет-магазина спортивного питания.</p>
+  </footer>
+</body>
+</html>

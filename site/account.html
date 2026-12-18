@@ -1,0 +1,10 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/style.css"><title>Личный кабинет — Athlos</title></head>
+<body data-page="account"><main class="wrap" id="account">
+<p class="crumbs"><a href="index.html">Главная</a> / Личный кабинет</p><h1 id="hello">Личный кабинет</h1>
+<div class="cart-grid"><form id="profile" class="panel"><h2>Мои данные</h2>
+<label class="field">Имя и фамилия<input name="fullname" required></label>
+<label class="field">Электронная почта<input name="email" type="email" readonly></label>
+<label class="field">Телефон<input name="phone" type="tel" required pattern="[0-9+\(\)\s\-]{10,}" autocomplete="tel" placeholder="+7 900 000-00-00"></label>
+<button class="btn" type="submit">Сохранить</button></form>
+<aside class="panel"><h2>Мои заказы</h2><div id="orders"></div><button class="btn ghost sm" id="logout" type="button">Выйти из аккаунта</button></aside></div>
+</main><script src="js/data.js"></script><script src="js/validate.js"></script><script src="js/main.js"></script></body></html>

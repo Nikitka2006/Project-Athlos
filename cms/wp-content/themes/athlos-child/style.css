@@ -1,0 +1,131 @@
+/*
+ Theme Name:   Athlos Child
+ Description:  Дочерняя тема Storefront в фирменных цветах и шрифте Athlos
+ Author:       Athlos
+ Template:     storefront
+ Version:      1.0.0
+ Text Domain:  athlos-child
+*/
+
+:root {
+  --athlos-red: #d90f1f;
+  --athlos-red-dark: #9b1b24;
+  --athlos-black: #0d0d0f;
+  --athlos-sand: #eae6e3;
+  --athlos-paper: #f4f2f0;
+  --athlos-line: #ddd8d4;
+  --athlos-gray: #6b6b72;
+}
+
+body,
+button,
+input,
+select,
+textarea,
+.site-title,
+.main-navigation ul li a {
+  font-family: "Montserrat", system-ui, sans-serif;
+}
+
+body {
+  background-color: var(--athlos-paper);
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-weight: 800;
+  letter-spacing: 0;
+}
+
+/* Шапка: белая, тонкая линия снизу, название с широким межбуквенным интервалом */
+.site-header {
+  background-color: #fff;
+  border-bottom: 1px solid var(--athlos-line);
+}
+.site-branding .site-title a,
+.site-branding .site-title a:hover {
+  color: var(--athlos-black);
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+.main-navigation ul li a:hover,
+.main-navigation ul li.current-menu-item > a {
+  color: var(--athlos-red);
+}
+
+/* Кнопки */
+.button,
+button,
+input[type="button"],
+input[type="reset"],
+input[type="submit"],
+.woocommerce a.button,
+.woocommerce button.button,
+.woocommerce input.button,
+.woocommerce #respond input#submit,
+.woocommerce a.button.alt,
+.woocommerce button.button.alt,
+.woocommerce input.button.alt {
+  background-color: var(--athlos-red) !important;
+  border-radius: 12px;
+  color: #fff !important;
+  font-weight: 700;
+}
+.button:hover,
+button:hover,
+.woocommerce a.button:hover,
+.woocommerce button.button:hover,
+.woocommerce a.button.alt:hover,
+.woocommerce button.button.alt:hover {
+  background-color: var(--athlos-red-dark) !important;
+}
+
+/* Карточки товаров, цены, метка скидки */
+ul.products li.product {
+  background: #fff;
+  border: 1px solid var(--athlos-line);
+  border-radius: 16px;
+  padding: 1em;
+}
+.woocommerce ul.products li.product .woocommerce-loop-product__title {
+  font-weight: 700;
+}
+.woocommerce ul.products li.product .price,
+.woocommerce div.product p.price,
+.woocommerce div.product span.price {
+  color: var(--athlos-black);
+  font-weight: 800;
+}
+.woocommerce span.onsale {
+  background-color: var(--athlos-red);
+  border-radius: 8px;
+  color: #fff;
+}
+.woocommerce-info,
+.woocommerce-message {
+  border-top-color: var(--athlos-red);
+}
+
+/* Подвал */
+.site-footer {
+  background-color: var(--athlos-black);
+  color: #cfcac6;
+}
+.site-footer a:not(.button),
+.site-footer h1,
+.site-footer h2,
+.site-footer h3 {
+  color: #fff;
+}
+
+/* Блок промокода из плагина athlos-extras */
+.athlos-promo {
+  background: var(--athlos-sand);
+  border-left: 4px solid var(--athlos-red);
+  border-radius: 8px;
+  margin: 1em 0;
+  padding: 0.9em 1.2em;
+}

@@ -1,0 +1,22 @@
+{
+  "name": "athlos",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Интернет-магазин спортивного питания ATHLOS: общие команды для всего проекта",
+  "scripts": {
+    "build": "npm --prefix client run build",
+    "start": "npm --prefix server start",
+    "test": "npm --prefix server test && npm --prefix client test",
+    "test:e2e": "node --test \"tests/e2e/*.e2e.test.mjs\"",
+    "trace": "node tools/trace.mjs",
+    "docker:up": "docker compose up --build -d",
+    "docker:down": "docker compose down",
+    "smoke": "node tools/smoke.mjs",
+    "perf": "node tools/measure.mjs",
+    "audit": "node tools/audit.mjs",
+    "load": "node tools/load.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.50.0"
+  }
+}

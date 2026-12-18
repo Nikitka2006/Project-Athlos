@@ -1,0 +1,383 @@
+{
+ "categories": [
+  {
+   "slug": "protein",
+   "title": "Протеин",
+   "description": "Изоляты, казеин и гейнеры для набора и сохранения мышечной массы.",
+   "about": {
+    "description": "Белок для набора и сохранения мышечной массы. Хорошо растворяется в воде или молоке, подходит для приёма после тренировки и между приёмами пищи.",
+    "composition": "Белок, натуральные ароматизаторы, лецитин, подсластитель. Без ГМО.",
+    "usage": "Одна порция (30 г) в 200–250 мл воды или молока. Принимайте после тренировки или как перекус."
+   }
+  },
+  {
+   "slug": "creatine",
+   "title": "Креатин",
+   "description": "Креатин моногидрат в порошке и капсулах для силы и выносливости.",
+   "about": {
+    "description": "Креатин повышает силовую выносливость и помогает быстрее восстанавливаться между подходами.",
+    "composition": "Креатин моногидрат 100%. Без добавок и красителей.",
+    "usage": "3–5 г в день, запивая водой. В дни без тренировок принимайте в то же время."
+   }
+  },
+  {
+   "slug": "amino",
+   "title": "Аминокислоты",
+   "description": "BCAA, глютамин и предтренировочные комплексы для энергии и восстановления.",
+   "about": {
+    "description": "Аминокислоты и предтренировочные комплексы для энергии и восстановления во время нагрузок.",
+    "composition": "Аминокислоты, регуляторы кислотности, ароматизатор, подсластитель.",
+    "usage": "1 порция за 20–30 минут до тренировки или во время неё, разведённая в 300 мл воды."
+   }
+  },
+  {
+   "slug": "vitamins",
+   "title": "Витамины",
+   "description": "Мультивитамины, омега-3 и витамин D для здоровья при регулярных тренировках.",
+   "about": {
+    "description": "Витамины и жирные кислоты для поддержания иммунитета и общего самочувствия при регулярных тренировках.",
+    "composition": "Активные компоненты в рекомендуемых суточных дозах, желатиновая капсула.",
+    "usage": "Принимайте по 1–2 капсулы в день во время еды. Перед применением проконсультируйтесь с врачом."
+   }
+  }
+ ],
+ "products": [
+  {
+   "id": 1,
+   "category": "protein",
+   "name": "Olympus Whey Isolate",
+   "brand": "Olympus",
+   "sizes": [
+    {
+     "label": "900 г",
+     "price": 3490
+    },
+    {
+     "label": "2 кг",
+     "price": 6890
+    }
+   ],
+   "discountPercent": 10,
+   "rating": 4.8,
+   "reviewsCount": 126,
+   "tag": "ХИТ",
+   "flavors": [
+    "Шоколад",
+    "Ваниль",
+    "Клубника"
+   ]
+  },
+  {
+   "id": 2,
+   "category": "protein",
+   "name": "Olympus Casein Night",
+   "brand": "Olympus",
+   "sizes": [
+    {
+     "label": "900 г",
+     "price": 3190
+    }
+   ],
+   "discountPercent": 0,
+   "rating": 4.7,
+   "reviewsCount": 74,
+   "tag": "",
+   "flavors": [
+    "Шоколад",
+    "Ваниль"
+   ]
+  },
+  {
+   "id": 3,
+   "category": "protein",
+   "name": "Zeus Mass Gainer",
+   "brand": "Zeus",
+   "sizes": [
+    {
+     "label": "2 кг",
+     "price": 2790
+    },
+    {
+     "label": "4 кг",
+     "price": 4990
+    }
+   ],
+   "discountPercent": 0,
+   "rating": 4.6,
+   "reviewsCount": 58,
+   "tag": "НОВИНКА",
+   "flavors": [
+    "Шоколад",
+    "Банан"
+   ]
+  },
+  {
+   "id": 4,
+   "category": "protein",
+   "name": "Delphi Protein Bar",
+   "brand": "Delphi",
+   "sizes": [
+    {
+     "label": "12 шт.",
+     "price": 1490
+    }
+   ],
+   "discountPercent": 0,
+   "rating": 4.5,
+   "reviewsCount": 87,
+   "tag": "",
+   "flavors": [
+    "Арахис",
+    "Карамель"
+   ]
+  },
+  {
+   "id": 5,
+   "category": "creatine",
+   "name": "Titan Creatine Monohydrate",
+   "brand": "Titan",
+   "sizes": [
+    {
+     "label": "300 г",
+     "price": 1290
+    },
+    {
+     "label": "500 г",
+     "price": 1890
+    }
+   ],
+   "discountPercent": 0,
+   "rating": 4.9,
+   "reviewsCount": 214,
+   "tag": "ХИТ",
+   "flavors": [
+    "Без вкуса",
+    "Лимон"
+   ]
+  },
+  {
+   "id": 6,
+   "category": "creatine",
+   "name": "Titan Creatine Caps",
+   "brand": "Titan",
+   "sizes": [
+    {
+     "label": "120 капс.",
+     "price": 1190
+    }
+   ],
+   "discountPercent": 15,
+   "rating": 4.7,
+   "reviewsCount": 63,
+   "tag": "−15%",
+   "flavors": [
+    "Без вкуса"
+   ]
+  },
+  {
+   "id": 7,
+   "category": "amino",
+   "name": "Hermes BCAA 2:1:1",
+   "brand": "Hermes",
+   "sizes": [
+    {
+     "label": "400 г",
+     "price": 1890
+    }
+   ],
+   "discountPercent": 0,
+   "rating": 4.7,
+   "reviewsCount": 98,
+   "tag": "НОВИНКА",
+   "flavors": [
+    "Лимон",
+    "Арбуз",
+    "Вишня"
+   ]
+  },
+  {
+   "id": 8,
+   "category": "amino",
+   "name": "Hermes Glutamine",
+   "brand": "Hermes",
+   "sizes": [
+    {
+     "label": "300 г",
+     "price": 1590
+    }
+   ],
+   "discountPercent": 0,
+   "rating": 4.6,
+   "reviewsCount": 45,
+   "tag": "",
+   "flavors": [
+    "Без вкуса"
+   ]
+  },
+  {
+   "id": 9,
+   "category": "amino",
+   "name": "Ares Pre-Workout",
+   "brand": "Ares",
+   "sizes": [
+    {
+     "label": "300 г",
+     "price": 2190
+    }
+   ],
+   "discountPercent": 0,
+   "rating": 4.5,
+   "reviewsCount": 112,
+   "tag": "ХИТ",
+   "flavors": [
+    "Кола",
+    "Тропик"
+   ]
+  },
+  {
+   "id": 10,
+   "category": "vitamins",
+   "name": "Apollo Multivitamin",
+   "brand": "Apollo",
+   "sizes": [
+    {
+     "label": "90 капс.",
+     "price": 1190
+    }
+   ],
+   "discountPercent": 15,
+   "rating": 4.8,
+   "reviewsCount": 156,
+   "tag": "−15%",
+   "flavors": [
+    "Без вкуса"
+   ]
+  },
+  {
+   "id": 11,
+   "category": "vitamins",
+   "name": "Nectar Omega-3",
+   "brand": "Nectar",
+   "sizes": [
+    {
+     "label": "120 капс.",
+     "price": 1490
+    }
+   ],
+   "discountPercent": 0,
+   "rating": 4.8,
+   "reviewsCount": 132,
+   "tag": "",
+   "flavors": [
+    "Без вкуса"
+   ]
+  },
+  {
+   "id": 12,
+   "category": "vitamins",
+   "name": "Apollo Vitamin D3",
+   "brand": "Apollo",
+   "sizes": [
+    {
+     "label": "60 капс.",
+     "price": 690
+    }
+   ],
+   "discountPercent": 0,
+   "rating": 4.9,
+   "reviewsCount": 87,
+   "tag": "",
+   "flavors": [
+    "Без вкуса"
+   ]
+  }
+ ],
+ "points": [
+  {
+   "id": 1,
+   "type": "pickup",
+   "city": "Москва",
+   "name": "Пункт выдачи «Тверская»",
+   "address": "ул. Тверская, 12",
+   "hours": "Ежедневно 9:00–21:00"
+  },
+  {
+   "id": 2,
+   "type": "pickup",
+   "city": "Москва",
+   "name": "Пункт выдачи «Парк Победы»",
+   "address": "Кутузовский пр-т, 24",
+   "hours": "Ежедневно 10:00–22:00"
+  },
+  {
+   "id": 3,
+   "type": "gym",
+   "city": "Москва",
+   "name": "Зал «Олимп»",
+   "address": "ул. Арбат, 35",
+   "hours": "Ежедневно 7:00–23:00"
+  },
+  {
+   "id": 4,
+   "type": "gym",
+   "city": "Москва",
+   "name": "Фитнес-клуб «Спарта»",
+   "address": "Ленинградский пр-т, 47",
+   "hours": "Круглосуточно"
+  },
+  {
+   "id": 5,
+   "type": "pickup",
+   "city": "Санкт-Петербург",
+   "name": "Пункт выдачи «Невский»",
+   "address": "Невский пр-т, 60",
+   "hours": "Ежедневно 9:00–21:00"
+  },
+  {
+   "id": 6,
+   "type": "gym",
+   "city": "Санкт-Петербург",
+   "name": "Зал «Титан»",
+   "address": "ул. Рубинштейна, 8",
+   "hours": "Ежедневно 7:00–23:00"
+  },
+  {
+   "id": 7,
+   "type": "pickup",
+   "city": "Казань",
+   "name": "Пункт выдачи «Баумана»",
+   "address": "ул. Баумана, 19",
+   "hours": "Ежедневно 10:00–20:00"
+  },
+  {
+   "id": 8,
+   "type": "gym",
+   "city": "Казань",
+   "name": "Зал «Атлет»",
+   "address": "ул. Петербургская, 52",
+   "hours": "Пн–Сб 8:00–22:00"
+  },
+  {
+   "id": 9,
+   "type": "pickup",
+   "city": "Екатеринбург",
+   "name": "Пункт выдачи «Плотинка»",
+   "address": "ул. Вайнера, 10",
+   "hours": "Ежедневно 9:00–21:00"
+  },
+  {
+   "id": 10,
+   "type": "gym",
+   "city": "Екатеринбург",
+   "name": "Фитнес-клуб «Гефест»",
+   "address": "ул. Малышева, 31",
+   "hours": "Круглосуточно"
+  }
+ ],
+ "promoCodes": [
+  {
+   "code": "ATHLOS10",
+   "percent": 10
+  }
+ ]
+}

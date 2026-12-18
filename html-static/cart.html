@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Корзина — Athlos</title>
+</head>
+<body>
+  <header>
+    <p><a href="index.html"><strong>ATHLOS</strong></a> — спортивное питание с греческим характером</p>
+    <nav aria-label="Основное меню">
+      <ul>
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="catalog.html">Каталог</a></li>
+        <li><a href="points.html">Пункты выдачи и залы</a></li>
+        <li><a href="info.html">Доставка и оплата</a></li>
+        <li><a href="cart.html" aria-current="page">Корзина</a></li>
+        <li><a href="login.html">Вход</a></li>
+        <li><a href="register.html">Регистрация</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <nav aria-label="Хлебные крошки"><ol><li><a href="index.html">Главная</a></li><li aria-current="page">Корзина</li></ol></nav>
+    <h1>Корзина</h1>
+
+    <section>
+      <h2>Состав заказа</h2>
+      <p>Пример содержимого корзины.</p>
+      <table>
+        <caption>Товары в корзине</caption>
+        <thead><tr><th scope="col">Товар</th><th scope="col">Вкус</th><th scope="col">Цена</th><th scope="col">Количество</th><th scope="col">Сумма</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Olympus Whey Isolate 900 г</th><td>Шоколад</td><td>3 490 ₽</td><td>1</td><td>3 490 ₽</td></tr>
+          <tr><th scope="row">Titan Creatine Monohydrate 300 г</th><td>Без вкуса</td><td>1 290 ₽</td><td>2</td><td>2 580 ₽</td></tr>
+        </tbody>
+        <tfoot>
+          <tr><th scope="row" colspan="4">Товары</th><td>6 070 ₽</td></tr>
+          <tr><th scope="row" colspan="4">Доставка</th><td>Бесплатно</td></tr>
+          <tr><th scope="row" colspan="4">Скидка</th><td>0 ₽</td></tr>
+          <tr><th scope="row" colspan="4">Итого</th><td><strong>6 070 ₽</strong></td></tr>
+        </tfoot>
+      </table>
+    </section>
+
+    <form action="cart.html" method="get">
+      <h2>Промокод</h2>
+      <p><label for="promo">Промокод</label><br>
+      <input id="promo" name="promo" type="text"></p>
+      <p><button type="submit">Применить</button></p>
+      <p>Попробуйте ATHLOS10.</p>
+    </form>
+
+    <form action="cart.html" method="post">
+      <h2>Данные получателя</h2>
+      <p><label for="fullname">Имя и фамилия</label><br>
+      <input id="fullname" name="fullname" type="text" required autocomplete="name"></p>
+      <p><label for="phone">Телефон</label><br>
+      <input id="phone" name="phone" type="tel" required pattern="[0-9+\(\)\s\-]{10,}" autocomplete="tel"></p>
+      <p><label for="email">Электронная почта</label><br>
+      <input id="email" name="email" type="email" autocomplete="email"></p>
+      <p><label for="delivery">Способ получения</label><br>
+      <select id="delivery" name="delivery">
+        <option value="courier">Курьер (бесплатно от 3 000 ₽)</option>
+        <option value="point">Пункт выдачи или зал (бесплатно)</option>
+      </select></p>
+      <p><label for="address">Адрес доставки</label><br>
+      <input id="address" name="address" type="text" autocomplete="street-address"></p>
+      <p><label for="pay">Оплата</label><br>
+      <select id="pay" name="pay">
+        <option value="card">Картой онлайн</option>
+        <option value="cash">При получении</option>
+      </select></p>
+      <p><button type="submit">Оформить заказ</button></p>
+    </form>
+  </main>
+  <footer>
+    <h2>Контакты</h2>
+    <p><a href="tel:+78000000000">+7 (800) 000-00-00</a><br>
+    <a href="mailto:hello@athlos.shop">hello@athlos.shop</a><br>
+    Ежедневно, 9:00–21:00</p>
+    <p>© 2026 Athlos. Учебный проект интернет-магазина спортивного питания.</p>
+  </footer>
+</body>
+</html>

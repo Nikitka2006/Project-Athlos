@@ -1,0 +1,14 @@
+**/node_modules
+**/dist
+.git
+_setup
+server/data
+tests
+tools
+docs
+design
+site
+html-static
+framework
+cms
+*.log

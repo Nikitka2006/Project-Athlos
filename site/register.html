@@ -1,0 +1,12 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/style.css"><title>Регистрация — Athlos</title></head>
+<body data-page="register"><main class="wrap"><form id="reg" class="panel auth">
+<h1>Регистрация</h1><p>Создайте аккаунт, чтобы быстрее оформлять заказы и видеть их историю.</p>
+<label class="field">Имя и фамилия<input name="fullname" required autocomplete="name" placeholder="Иван Петров"></label>
+<label class="field">Электронная почта<input name="email" type="email" required autocomplete="email" placeholder="name@mail.ru"></label>
+<label class="field">Телефон<input name="phone" type="tel" required pattern="[0-9+\(\)\s\-]{10,}" autocomplete="tel" placeholder="+7 900 000-00-00"></label>
+<label class="field">Пароль<input name="pass" type="password" required minlength="8" autocomplete="new-password" placeholder="Не короче 8 символов"></label>
+<label class="field">Повторите пароль<input name="pass2" type="password" required minlength="8" autocomplete="new-password" placeholder="Ещё раз пароль"></label>
+<label class="check"><input type="checkbox" name="agree" required> Согласен на обработку персональных данных</label>
+<p class="err" id="err" role="alert"></p>
+<button class="btn" type="submit">Создать аккаунт</button>
+<p class="alt">Уже есть аккаунт? <a data-keep href="login.html">Войти</a></p></form></main><script src="js/data.js"></script><script src="js/validate.js"></script><script src="js/main.js"></script></body></html>

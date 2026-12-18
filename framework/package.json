@@ -1,0 +1,14 @@
+{
+  "name": "athlos-framework",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Работа 4: главная и каталог ATHLOS, пересобранные на Tailwind CSS",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.0",
+    "tailwindcss": "^4.1.0"
+  }
+}

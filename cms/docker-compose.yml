@@ -1,0 +1,58 @@
+# WordPress + WooCommerce для работы 9.
+#   docker compose -f cms/docker-compose.yml up -d       — запустить сайт: http://localhost:8080
+#   node cms/setup.mjs                                    — установить, настроить и наполнить
+#   docker compose -f cms/docker-compose.yml down -v      — удалить сайт вместе с данными
+# Дочерняя тема и плагин из папки wp-content подключаются в контейнер как есть: правите файлы на своём компьютере,
+# изменения видны на сайте сразу.
+# Логины и пароли — только для локальной разработки. Порт открыт только на вашем компьютере.
+name: athlos-cms
+
+services:
+  db:
+    image: mariadb:11
+    environment:
+      MARIADB_DATABASE: wordpress
+      MARIADB_USER: wordpress
+      MARIADB_PASSWORD: wordpress
+      MARIADB_ROOT_PASSWORD: root
+    volumes:
+      - cms-db:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  wordpress:
+    image: wordpress:latest
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:8080:80"
+    environment: &wp-env
+      WORDPRESS_DB_HOST: db
+      WORDPRESS_DB_USER: wordpress
+      WORDPRESS_DB_PASSWORD: wordpress
+      WORDPRESS_DB_NAME: wordpress
+    volumes:
+      - cms-html:/var/www/html
+      - ./wp-content/themes/athlos-child:/var/www/html/wp-content/themes/athlos-child
+      - ./wp-content/plugins/athlos-extras:/var/www/html/wp-content/plugins/athlos-extras
+
+  # Командная строка WordPress (WP-CLI). Запускается только по требованию: docker compose run --rm wpcli wp ...
+  wpcli:
+    image: wordpress:cli
+    profiles: ["tools"]
+    user: "33:33"
+    depends_on:
+      - wordpress
+    environment: *wp-env
+    volumes:
+      - cms-html:/var/www/html
+      - ./wp-content/themes/athlos-child:/var/www/html/wp-content/themes/athlos-child
+      - ./wp-content/plugins/athlos-extras:/var/www/html/wp-content/plugins/athlos-extras
+
+volumes:
+  cms-db:
+  cms-html:
